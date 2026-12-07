@@ -137,9 +137,9 @@ Senior Onsite Support Engineer on university learning platforms.
 <!-- SHIPPED:START -->
 | Repo | Latest commit | Date |
 |---|---|---|
+| [TurnUp.io](https://github.com/Sufyan-Farooq/TurnUp.io) | [Polish pawn hops and dice rolls across board games](https://github.com/Sufyan-Farooq/TurnUp.io/commit/2ab644919b64c6f2a24e32366b79f4dc34708576) | 2026-12-06 |
 | [sufyanfarooq.com](https://github.com/Sufyan-Farooq/sufyanfarooq.com) | [Replace the hero orbit with a particle sculpture](https://github.com/Sufyan-Farooq/sufyanfarooq.com/commit/40dd8e1a2a8d312bdeb67437add5a9daff6c8de8) | 2026-11-30 |
 | [lindecorrotech](https://github.com/Sufyan-Farooq/lindecorrotech) | [Update second phone number to +966 55 728 0630](https://github.com/Sufyan-Farooq/lindecorrotech/commit/df3f4ea33221dd6e4584d49f7815467bfa9ad994) | 2026-11-19 |
-| [TurnUp.io](https://github.com/Sufyan-Farooq/TurnUp.io) | [Cap memory for turnup containers on Oracle](https://github.com/Sufyan-Farooq/TurnUp.io/commit/a47bedf4d6a1a54a2b226b095da3450290400a03) | 2026-10-28 |
 | [Mawarith](https://github.com/Sufyan-Farooq/Mawarith) | [Remove AI advisor and add Docker deployment](https://github.com/Sufyan-Farooq/Mawarith/commit/d89f8aee8e9de27e5f2fc3d6b31a81f84dd3c4f2) | 2026-09-27 |
 | [Riyasat](https://github.com/Sufyan-Farooq/Riyasat) | [Fix password recovery and add Google sign-in](https://github.com/Sufyan-Farooq/Riyasat/commit/73f20087a93c878ca1d34f6e499d59e920ad4e23) | 2026-10-07 |
 <!-- SHIPPED:END -->
